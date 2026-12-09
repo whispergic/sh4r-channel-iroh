@@ -1,0 +1,20 @@
+{
+  "name": "@whispergic/sh4r-channel-iroh",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "main": "src/index.ts",
+  "scripts": {
+    "test": "bun test",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@number0/iroh": "1.2.0",
+    "@whispergic/sh4r-channel": "file:../sh4r-channel",
+    "@whispergic/sh4r-common": "file:../sh4r-common"
+  },
+  "devDependencies": {
+    "@types/bun": "^1.4.5",
+    "typescript": "^7.0.2"
+  }
+}
